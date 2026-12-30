@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WattsCharge</string>
+    <string name="app_subtitle">Monitor de potencia de carga de ultra bajo consumo</string>
+
+    <string name="status_charging_format">Cargando • %1$s</string>
+    <string name="status_not_charging">Desconectado</string>
+    <string name="status_waiting_watts">0.0 W</string>
+    <string name="preview_icon_label">Vista previa en barra de estado</string>
+
+    <string name="metric_voltage">Voltaje</string>
+    <string name="metric_current">Corriente</string>
+    <string name="metric_temp">Temperatura</string>
+    <string name="metric_battery">Batería</string>
+    <string name="metric_peak">Pico de sesión</string>
+
+    <string name="toggle_title">Indicador \"N w\" en barra de estado</string>
+    <string name="toggle_subtitle">Solo se muestra al cargar. Se pausa con la pantalla apagada y consume 0% al desconectar.</string>
+
+    <string name="section_settings">Ajustes de bajo consumo y sensor</string>
+    <string name="setting_icon_layout_label">Acomodo de \"w\" dentro del icono</string>
+    <string name="layout_bottom">Abajo</string>
+    <string name="layout_top">Arriba</string>
+    <string name="layout_right">Derecha</string>
+    <string name="layout_left">Izquierda</string>
+
+    <string name="setting_interval_label">Frecuencia de actualización (solo pantalla encendida)</string>
+    <string name="interval_fast">3 s</string>
+    <string name="interval_balanced">5 s (Eco)</string>
+    <string name="interval_ultra">10 s (Ultra Eco)</string>
+
+    <string name="setting_unit_label">Unidad de corriente del dispositivo</string>
+    <string name="unit_auto">Auto</string>
+    <string name="unit_ua">µA</string>
+    <string name="unit_ma">mA</string>
+
+    <string name="battery_opt_title">Inicio automático garantizado</string>
+    <string name="battery_opt_desc">Permite que el icono aparezca al instante al conectar el cargador incluso con la app cerrada.</string>
+    <string name="battery_opt_button_request">Permitir sin restricciones</string>
+    <string name="battery_opt_button_done">Optimización desactivada ✓</string>
+
+    <string name="notification_channel_name">Potencia de carga (Watts)</string>
+    <string name="notification_channel_description">Muestra los watts actuales en la barra de estado únicamente mientras el dispositivo se está cargando.</string>
+    <string name="notification_title_format">Cargando a %1$d W %2$s</string>
+    <string name="notification_peak_format">Pico: %.1f W</string>
+    <string name="action_disable">Desactivar</string>
+
+    <string name="source_ac">AC</string>
+    <string name="source_usb">USB</string>
+    <string name="source_wireless">Inalámbrica</string>
+
+    <string name="tile_label">Watts carga</string>
+    <string name="permission_notifications_required">Se necesita permiso de notificaciones para mostrar el icono \"N w\" en la barra de estado.</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#6EDBB4</color>
+    <color name="brand_on_primary">#003828</color>
+    <color name="brand_primary_container">#00513C</color>
+    <color name="brand_on_primary_container">#8BF8CF</color>
+    <color name="surface_bg">#0F1413</color>
+    <color name="card_bg">#19201E</color>
+    <color name="status_bar_preview_bg">#060908</color>
+    <color name="text_primary">#ECF2EF</color>
+    <color name="text_secondary">#9AA9A3</color>
+    <color name="accent_charging">#6EDBB4</color>
+    <color name="accent_idle">#8C9B95</color>
+</resources>
